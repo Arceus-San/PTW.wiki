@@ -1,5 +1,3 @@
-Notre projet vise à créer un site permettant à un vacancier, voulant visiter la région Pays de la Loire, de choisir son hébergement.
-
 Nos données sont tirées de l'open data de la région Pays de la Loire :
 - Hôtels : https://data.paysdelaloire.fr/explore/dataset/234400034_070-006_offre-touristique-hotels-rpdl/table/?disjunctive.categorie&disjunctive.commune
 - Campings : https://data.paysdelaloire.fr/explore/dataset/234400034_070-005_offre-touristique-hotelleries-de-plein-air-rpdl/table/?disjunctive.categorie&disjunctive.commune
