@@ -1,6 +1,6 @@
 ## MongoDB pour la base de donnée
 
-## pour les charts
+## D3 pour les charts
 
 ## NodeJS pour le framework
 
