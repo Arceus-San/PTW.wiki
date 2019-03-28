@@ -1,5 +1,7 @@
-##  MongoDB pour la base de donnée
+## MongoDB pour la base de donnée
 
 ## pour les charts
 
-## pour le framework
+## NodeJS pour le framework
+
+## Leaflet et OpenStreetMap pour la carte
