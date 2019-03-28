@@ -3,3 +3,5 @@
 - Discussions autour de la maquette : abandon de la navigation par onglets, une seule page avec un formulaire évolutif. Statistiques aiguillant le choix de l'utilisateur.
 - Changement de la maquette en conséquence
 - Travail sur la carte
+
+## Jeudi 28 Mars
