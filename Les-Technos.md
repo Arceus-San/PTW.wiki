@@ -2,6 +2,6 @@
 
 ## D3 pour les charts
 
-## NodeJS pour le framework
+## NodeJS pour le serveur
 
 ## Leaflet et OpenStreetMap pour la carte
